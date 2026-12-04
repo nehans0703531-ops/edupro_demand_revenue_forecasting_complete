@@ -1,0 +1,51 @@
+CoursePrice,CourseDuration,CourseRating,CourseLevelEncoded,YearsOfExperience,TeacherRating,ExpertiseCategoryMatch,PastEnrollmentCount,PriceToDurationRatio,CourseCategory,CourseType,CourseLevel,PriceBand,DurationBucket,RatingTier,ExperienceBucket,Actual,Predicted
+47.29,31,4.66,1,2,4.48,1,95,1.5254838709677419,Cloud & DevOps,Self-Paced,Beginner,Low,Standard,Elite,Junior,8751.15,10306.229674079003
+74.22,28,3.73,1,1,4.2,1,53,2.650714285714286,Web Development,Hybrid,Beginner,Low,Standard,Developing,Junior,7418.39,8459.910630454846
+63.46,13,3.66,1,1,3.85,1,53,4.881538461538462,Web Development,Hybrid,Beginner,Low,Short,Developing,Junior,7637.26,8495.712411905275
+148.31,83,4.36,3,11,4.66,0,10,1.7868674698795182,Business & Finance,Self-Paced,Advanced,High,Extended,Strong,Senior,4642.09,6032.4550999400835
+48.16,16,4.5,1,18,4.64,0,113,3.01,Data Science,Self-Paced,Beginner,Low,Short,Elite,Senior,9535.64,10885.327704478803
+70.47,27,4.12,1,9,3.96,1,57,2.61,Business & Finance,Hybrid,Beginner,Low,Standard,Strong,Senior,8170.92,8844.767777762554
+138.35,51,4.33,3,4,4.34,1,24,2.7127450980392154,Data Science,Self-Paced,Advanced,Medium,Extended,Strong,Mid-Level,6447.17,9037.098768202997
+55.64,26,4.36,1,3,4.59,1,119,2.14,Data Science,Self-Paced,Beginner,Low,Standard,Strong,Junior,11100.16,10995.129873802225
+194.5,45,5.0,2,6,5.0,1,42,4.322222222222222,Cybersecurity,Live Bootcamp,Intermediate,High,Standard,Elite,Mid-Level,15978.1,18634.46398841242
+56.53,23,4.75,1,15,4.58,1,116,2.457826086956522,Cybersecurity,Self-Paced,Beginner,Low,Short,Elite,Senior,12883.33,12439.133242503276
+68.71,15,4.51,1,10,4.55,1,115,4.580666666666667,Data Science,Hybrid,Beginner,Low,Short,Elite,Senior,15088.539999999999,14961.674866154697
+164.62,74,4.93,3,6,5.0,1,37,2.2245945945945946,Cybersecurity,Self-Paced,Advanced,High,Extended,Elite,Mid-Level,11712.77,11317.430316918175
+49.07,24,4.86,1,6,4.28,0,108,2.044583333333333,Web Development,Self-Paced,Beginner,Low,Short,Elite,Mid-Level,10250.6,9130.354598086918
+76.58,24,4.54,1,16,4.71,1,113,3.1908333333333334,Cybersecurity,Hybrid,Beginner,Medium,Short,Elite,Senior,14389.2,15234.382556598084
+78.63,28,4.2,1,2,4.3,1,57,2.8082142857142856,Cloud & DevOps,Hybrid,Beginner,Medium,Standard,Strong,Junior,10056.99,8995.813160214815
+46.65,15,4.41,1,2,4.48,1,95,3.11,Cloud & DevOps,Self-Paced,Beginner,Low,Short,Elite,Junior,8217.1,9299.571788037389
+76.53,50,4.32,2,4,4.34,1,64,1.5306,Data Science,Self-Paced,Intermediate,Medium,Extended,Strong,Mid-Level,8843.1,10357.009372048926
+45.22,46,4.28,1,17,4.93,1,117,0.9830434782608696,Web Development,Self-Paced,Beginner,Low,Extended,Strong,Senior,9295.2,10429.587868827606
+81.48,21,4.31,1,23,4.43,1,80,3.8800000000000003,Business & Finance,Live Bootcamp,Beginner,Medium,Short,Strong,Senior,12413.470000000001,13027.97997961806
+83.68,46,4.41,2,2,4.69,1,52,1.819130434782609,Cloud & DevOps,Self-Paced,Intermediate,Medium,Extended,Elite,Junior,7351.31,8976.39171799978
+49.08,28,3.99,1,9,3.99,1,102,1.752857142857143,Web Development,Self-Paced,Beginner,Low,Standard,Strong,Senior,8785.33,8613.695077839595
+114.23,41,4.55,2,1,4.38,0,30,2.78609756097561,Cloud & DevOps,Hybrid,Intermediate,Medium,Standard,Elite,Junior,6853.89,7290.575544122864
+102.59,38,4.25,1,6,4.34,1,55,2.6997368421052634,Business & Finance,Live Bootcamp,Beginner,Medium,Standard,Strong,Mid-Level,10597.49,9291.24505194961
+239.82,69,4.67,3,1,4.31,1,19,3.4756521739130433,Cybersecurity,Live Bootcamp,Advanced,High,Extended,Elite,Junior,8885.369999999999,10852.362573879831
+108.99,6,4.5,1,7,4.65,0,44,18.165,Cloud & DevOps,Live Bootcamp,Beginner,Medium,Short,Elite,Mid-Level,9067.92,11984.723429904208
+147.11,40,4.41,2,4,4.34,1,48,3.6777500000000005,Data Science,Live Bootcamp,Intermediate,High,Standard,Elite,Mid-Level,14012.18,13828.356671982234
+49.09,18,4.31,1,3,4.59,1,123,2.727222222222222,Data Science,Self-Paced,Beginner,Low,Short,Strong,Junior,10802.42,10849.773381500214
+248.68,37,4.7,3,1,4.29,1,33,6.721081081081081,Data Science,Live Bootcamp,Advanced,High,Standard,Elite,Junior,12608.08,15186.65218867868
+266.64,67,3.54,3,8,3.49,1,15,3.979701492537313,Data Science,Live Bootcamp,Advanced,High,Extended,Developing,Mid-Level,8559.16,10373.219356565627
+85.72,23,4.75,1,1,4.63,1,104,3.7269565217391305,Data Science,Live Bootcamp,Beginner,Medium,Short,Elite,Junior,15789.6,15266.604601477327
+80.58,28,3.93,1,13,3.98,1,52,2.8778571428571427,Cloud & DevOps,Live Bootcamp,Beginner,Medium,Standard,Strong,Senior,8908.01,8804.928013993806
+131.19,57,4.76,3,1,4.51,1,36,2.301578947368421,Data Science,Self-Paced,Advanced,Medium,Extended,Elite,Junior,10134.39,10426.35386987766
+111.96,31,4.51,2,3,4.31,1,32,3.611612903225806,Business & Finance,Hybrid,Intermediate,Medium,Standard,Elite,Junior,7081.47,9388.095279455612
+70.76,11,4.69,1,6,4.35,0,85,6.4327272727272735,Data Science,Hybrid,Beginner,Low,Short,Elite,Mid-Level,11339.29,11423.189809989457
+119.17,71,3.96,3,1,4.06,1,28,1.678450704225352,Cloud & DevOps,Self-Paced,Advanced,Medium,Extended,Strong,Junior,7060.74,6024.6172543210405
+189.84,48,4.27,3,15,3.99,0,19,3.955,Web Development,Hybrid,Advanced,High,Extended,Strong,Senior,7622.06,7402.655816261514
+82.55,23,4.55,1,11,4.34,1,95,3.5891304347826085,Cloud & DevOps,Live Bootcamp,Beginner,Medium,Short,Elite,Senior,13715.97,14325.56151075731
+42.72,34,4.59,1,2,4.4,0,62,1.256470588235294,Business & Finance,Self-Paced,Beginner,Low,Standard,Elite,Junior,5357.1,5842.3444983588315
+84.45,40,4.33,1,9,4.31,0,44,2.11125,UI/UX Design,Live Bootcamp,Beginner,Medium,Standard,Strong,Senior,6422.490000000001,7342.393875901315
+127.4,41,3.71,2,2,4.09,1,26,3.107317073170732,Cloud & DevOps,Hybrid,Intermediate,Medium,Standard,Developing,Junior,6701.24,6813.981862949569
+104.78,46,4.09,2,3,4.22,1,45,2.2778260869565217,Data Science,Self-Paced,Intermediate,Medium,Extended,Strong,Junior,8026.08,9266.995120765721
+99.91,37,4.73,1,6,4.72,0,39,2.7002702702702703,Business & Finance,Live Bootcamp,Beginner,Medium,Standard,Elite,Mid-Level,7723.01,7323.6743386809
+57.25,29,4.79,1,4,4.98,1,113,1.9741379310344827,Data Science,Self-Paced,Beginner,Low,Standard,Elite,Mid-Level,13244.43,12762.398177484514
+140.35,45,4.23,2,3,4.18,1,48,3.118888888888889,Data Science,Hybrid,Intermediate,Medium,Standard,Strong,Junior,11607.08,10748.783985849404
+168.18,47,4.89,2,1,4.63,0,19,3.5782978723404257,UI/UX Design,Live Bootcamp,Intermediate,High,Extended,Elite,Junior,6163.75,5679.615920687578
+41.87,26,4.32,1,2,4.02,1,94,1.6103846153846153,Cybersecurity,Self-Paced,Beginner,Low,Standard,Strong,Junior,7195.26,8830.485052970489
+113.63,27,4.5,2,20,4.58,1,63,4.2085185185185185,Cybersecurity,Hybrid,Intermediate,Medium,Standard,Elite,Senior,12516.52,12872.908782261871
+42.31,19,4.28,1,6,4.58,1,79,2.226842105263158,Business & Finance,Self-Paced,Beginner,Low,Short,Strong,Mid-Level,6170.83,7734.444027436296
+197.88,43,4.97,2,11,4.97,1,54,4.601860465116279,Web Development,Live Bootcamp,Intermediate,High,Standard,Elite,Senior,21875.649999999998,19604.39046579888
+57.7,19,4.47,1,2,4.56,0,56,3.0368421052631582,Web Development,Self-Paced,Beginner,Low,Short,Elite,Junior,6693.03,6609.7302852484845

@@ -1,0 +1,12 @@
+Target,Model,MAE,RMSE,R2
+EnrollmentCount,Linear Regression,7.916,9.604,0.9766
+EnrollmentCount,Ridge Regression,7.805,9.387,0.9777
+EnrollmentCount,Lasso Regression,7.713,9.616,0.9766
+EnrollmentCount,Random Forest,9.037,11.932,0.9639
+EnrollmentCount,Gradient Boosting,9.914,13.385,0.9546
+CourseRevenue,Linear Regression,954.516,1314.182,0.8413
+CourseRevenue,Ridge Regression,954.114,1310.35,0.8422
+CourseRevenue,Lasso Regression,954.43,1313.814,0.8414
+CourseRevenue,Random Forest,1235.512,1505.119,0.7919
+CourseRevenue,Gradient Boosting,993.438,1259.65,0.8542
+CategoryRevenue,Aggregated (Gradient Boosting),4929.42,5644.11,0.9975

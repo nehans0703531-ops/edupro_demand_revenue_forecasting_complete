@@ -1,0 +1,7 @@
+CourseCategory,CourseCount,ActualEnrollments,PredictedEnrollments,ActualCategoryRevenue,PredictedCategoryRevenue,RevenueVariancePct
+Business & Finance,43,4504,4486.4,360075.89,366164.07,1.69
+Cloud & DevOps,47,5399,5352.7,442825.22,449236.51,1.45
+Cybersecurity,35,4168,4201.8,359750.1,365940.89,1.72
+Data Science,47,6581,6655.2,555427.69,563894.38,1.52
+UI/UX Design,30,2921,2927.1,235439.74,236532.47,0.46
+Web Development,48,6024,5986.7,544023.02,542696.18,-0.24

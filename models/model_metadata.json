@@ -1,0 +1,31 @@
+{
+  "best_models": {
+    "EnrollmentCount": "Ridge Regression",
+    "CourseRevenue": "Gradient Boosting"
+  },
+  "numeric_features": [
+    "CoursePrice",
+    "CourseDuration",
+    "CourseRating",
+    "CourseLevelEncoded",
+    "YearsOfExperience",
+    "TeacherRating",
+    "ExpertiseCategoryMatch",
+    "PastEnrollmentCount",
+    "PriceToDurationRatio"
+  ],
+  "categorical_features": [
+    "CourseCategory",
+    "CourseType",
+    "CourseLevel",
+    "PriceBand",
+    "DurationBucket",
+    "RatingTier",
+    "ExperienceBucket"
+  ],
+  "dropped_correlated_features": [
+    "InstructorQualityIndex",
+    "PastAvgRevenue",
+    "PastRevenuePerEnrollment"
+  ]
+}

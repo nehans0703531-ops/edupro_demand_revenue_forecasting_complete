@@ -1,0 +1,251 @@
+CourseID,TeacherID,CourseCategory,CourseType,CourseLevel,CoursePrice,CourseDuration,CourseRating
+C0001,T0105,Web Development,Self-Paced,Beginner,56.36,6,3.82
+C0002,T0090,Web Development,Hybrid,Advanced,202.97,51,5.0
+C0003,T0059,Cloud & DevOps,Live Bootcamp,Beginner,109.44,15,4.8
+C0004,T0108,Business & Finance,Hybrid,Intermediate,155.12,42,4.33
+C0005,T0030,UI/UX Design,Hybrid,Advanced,184.18,53,4.18
+C0006,T0089,Data Science,Hybrid,Intermediate,116.52,50,4.12
+C0007,T0006,Web Development,Hybrid,Beginner,74.22,28,3.73
+C0008,T0119,Cloud & DevOps,Self-Paced,Intermediate,104.11,33,4.85
+C0009,T0100,UI/UX Design,Self-Paced,Beginner,61.05,34,4.08
+C0010,T0095,Cybersecurity,Live Bootcamp,Intermediate,194.5,45,5.0
+C0011,T0068,Data Science,Live Bootcamp,Advanced,248.68,37,4.7
+C0012,T0017,Cybersecurity,Live Bootcamp,Beginner,108.2,14,4.3
+C0013,T0025,Cloud & DevOps,Hybrid,Intermediate,133.8,36,4.02
+C0014,T0030,UI/UX Design,Self-Paced,Beginner,46.32,21,4.28
+C0015,T0037,Business & Finance,Hybrid,Beginner,74.31,33,4.31
+C0016,T0106,Web Development,Self-Paced,Beginner,45.22,46,4.28
+C0017,T0038,Cybersecurity,Self-Paced,Beginner,41.87,26,4.32
+C0018,T0046,Cybersecurity,Self-Paced,Advanced,119.88,66,4.01
+C0019,T0076,Cloud & DevOps,Live Bootcamp,Beginner,82.55,23,4.55
+C0020,T0098,Cloud & DevOps,Hybrid,Intermediate,114.23,41,4.55
+C0021,T0096,Cloud & DevOps,Self-Paced,Beginner,50.73,37,
+C0022,T0031,Business & Finance,Hybrid,Intermediate,142.55,46,4.33
+C0023,T0082,Cloud & DevOps,Hybrid,Beginner,70.7,25,4.68
+C0024,T0041,Data Science,Self-Paced,Intermediate,102.2,49,4.03
+C0025,T0063,Cloud & DevOps,Self-Paced,Intermediate,83.68,46,4.41
+C0026,T0025,Cloud & DevOps,Self-Paced,Advanced,119.17,71,3.96
+C0027,T0112,Cybersecurity,Hybrid,Beginner,74.63,12,4.23
+C0028,T0077,UI/UX Design,Hybrid,Intermediate,116.84,48,4.44
+C0029,T0055,Business & Finance,Live Bootcamp,Intermediate,189.75,34,4.29
+C0030,T0071,Cybersecurity,Live Bootcamp,Beginner,86.98,22,5.0
+C0031,T0058,Data Science,Live Bootcamp,Advanced,266.64,67,3.54
+C0032,T0004,Cloud & DevOps,Self-Paced,Beginner,48.64,23,4.44
+C0033,T0105,Web Development,Hybrid,Intermediate,140.21,49,4.62
+C0034,T0089,Data Science,Self-Paced,Advanced,131.19,57,4.76
+C0035,T0087,UI/UX Design,Self-Paced,Beginner,54.54,11,4.35
+C0036,T0080,Business & Finance,Live Bootcamp,Intermediate,151.33,37,
+C0037,T0044,Cloud & DevOps,Self-Paced,Intermediate,81.1,45,4.63
+C0038,T0053,Cloud & DevOps,Self-Paced,Beginner,44.17,27,4.12
+C0039,T0112,Web Development,Self-Paced,Beginner,57.7,19,4.47
+C0040,T0051,Cloud & DevOps,Hybrid,Intermediate,109.9,35,4.43
+C0041,T0022,UI/UX Design,Hybrid,Beginner,60.27,15,4.77
+C0042,T0115,Web Development,Live Bootcamp,Intermediate,196.13,44,
+C0043,T0028,UI/UX Design,Live Bootcamp,Beginner,106.02,45,3.59
+C0044,T0002,Web Development,Live Bootcamp,Beginner,109.86,38,5.0
+C0045,T0007,Cybersecurity,Live Bootcamp,Intermediate,208.01,33,5.0
+C0046,T0045,Data Science,Live Bootcamp,Intermediate,147.11,40,4.41
+C0047,T0111,Data Science,Self-Paced,Beginner,58.37,25,
+C0048,T0003,Cloud & DevOps,Live Bootcamp,Beginner,86.25,11,3.82
+C0049,T0087,UI/UX Design,Self-Paced,Beginner,58.25,13,4.05
+C0050,T0070,Data Science,Self-Paced,Advanced,129.54,56,4.99
+C0051,T0087,UI/UX Design,Live Bootcamp,Beginner,86.72,6,4.15
+C0052,T0054,Cloud & DevOps,Live Bootcamp,Intermediate,187.99,38,4.24
+C0053,T0045,Data Science,Hybrid,Advanced,171.59,51,4.54
+C0054,T0010,Business & Finance,Self-Paced,Intermediate,84.35,34,4.63
+C0055,T0095,Cybersecurity,Self-Paced,Intermediate,78.24,37,4.9
+C0056,T0111,Data Science,Self-Paced,Beginner,49.09,18,4.31
+C0057,T0115,Web Development,Hybrid,Intermediate,132.86,37,
+C0058,T0063,Cloud & DevOps,Self-Paced,Intermediate,84.63,36,5.0
+C0059,T0004,Cloud & DevOps,Self-Paced,Advanced,131.35,59,4.2
+C0060,T0024,Cloud & DevOps,Live Bootcamp,Advanced,271.76,51,4.95
+C0061,T0024,Business & Finance,Self-Paced,Advanced,148.31,83,4.36
+C0062,T0016,Web Development,Self-Paced,Intermediate,89.14,44,
+C0063,T0106,Web Development,Live Bootcamp,Intermediate,157.86,38,5.0
+C0064,T0114,Web Development,Self-Paced,Intermediate,81.64,46,4.46
+C0065,T0017,Business & Finance,Live Bootcamp,Beginner,109.55,30,4.32
+C0066,T0120,Web Development,Self-Paced,Intermediate,85.47,38,4.27
+C0067,T0064,Cloud & DevOps,Hybrid,Intermediate,148.12,38,4.28
+C0068,T0051,Cloud & DevOps,Hybrid,Beginner,78.63,28,4.2
+C0069,T0103,Cybersecurity,Live Bootcamp,Advanced,239.82,69,4.67
+C0070,T0020,Business & Finance,Self-Paced,Beginner,42.31,19,4.28
+C0071,T0019,Data Science,Live Bootcamp,Advanced,317.66,65,4.77
+C0072,T0090,Web Development,Self-Paced,Beginner,60.13,6,4.72
+C0073,T0034,Cybersecurity,Self-Paced,Beginner,48.71,24,4.91
+C0074,T0088,Web Development,Self-Paced,Beginner,47.44,27,3.81
+C0075,T0105,Web Development,Live Bootcamp,Beginner,80.31,15,4.43
+C0076,T0114,Web Development,Live Bootcamp,Advanced,279.2,47,
+C0077,T0019,Web Development,Live Bootcamp,Advanced,232.21,45,4.68
+C0078,T0098,Cybersecurity,Self-Paced,Intermediate,76.69,40,4.23
+C0079,T0080,Web Development,Self-Paced,Advanced,153.77,63,4.62
+C0080,T0020,Business & Finance,Hybrid,Beginner,60.46,37,4.42
+C0081,T0031,Business & Finance,Live Bootcamp,Advanced,278.77,65,4.54
+C0082,T0022,Business & Finance,Live Bootcamp,Intermediate,156.94,38,4.56
+C0083,T0046,Cybersecurity,Live Bootcamp,Advanced,326.64,67,4.84
+C0084,T0010,Business & Finance,Self-Paced,Advanced,163.54,60,4.17
+C0085,T0029,UI/UX Design,Hybrid,Advanced,184.65,55,3.98
+C0086,T0095,Cybersecurity,Self-Paced,Beginner,53.06,17,4.85
+C0087,T0076,Cloud & DevOps,Self-Paced,Intermediate,99.58,40,3.98
+C0088,T0032,Data Science,Self-Paced,Beginner,49.47,25,5.0
+C0089,T0077,UI/UX Design,Self-Paced,Beginner,54.47,13,4.68
+C0090,T0059,Data Science,Self-Paced,Advanced,132.24,57,4.92
+C0091,T0120,Web Development,Self-Paced,Intermediate,91.45,32,
+C0092,T0060,Web Development,Self-Paced,Beginner,57.85,37,
+C0093,T0087,UI/UX Design,Self-Paced,Intermediate,93.56,37,4.2
+C0094,T0108,Business & Finance,Hybrid,Intermediate,148.92,48,4.43
+C0095,T0083,Cloud & DevOps,Self-Paced,Beginner,49.78,33,4.42
+C0096,T0016,Web Development,Live Bootcamp,Beginner,107.92,31,3.84
+C0097,T0069,Business & Finance,Live Bootcamp,Beginner,99.91,37,4.73
+C0098,T0033,Web Development,Hybrid,Beginner,63.46,13,3.66
+C0099,T0115,Web Development,Self-Paced,Beginner,52.95,38,5.0
+C0100,T0017,Business & Finance,Hybrid,Advanced,166.64,51,
+C0101,T0082,UI/UX Design,Live Bootcamp,Beginner,100.34,20,4.76
+C0102,T0054,Cloud & DevOps,Live Bootcamp,Intermediate,190.47,50,4.87
+C0103,T0045,Data Science,Live Bootcamp,Intermediate,186.96,51,4.46
+C0104,T0070,Data Science,Live Bootcamp,Beginner,104.88,40,5.0
+C0105,T0094,Cybersecurity,Self-Paced,Beginner,56.53,23,4.75
+C0106,T0031,Business & Finance,Self-Paced,Beginner,59.26,32,4.77
+C0107,T0063,Cloud & DevOps,Live Bootcamp,Beginner,92.97,23,4.39
+C0108,T0079,Cloud & DevOps,Self-Paced,Advanced,138.84,51,4.5
+C0109,T0118,Data Science,Self-Paced,Beginner,57.25,29,4.79
+C0110,T0023,Data Science,Hybrid,Beginner,59.41,14,4.43
+C0111,T0077,UI/UX Design,Self-Paced,Intermediate,92.32,35,4.78
+C0112,T0029,Web Development,Hybrid,Advanced,189.84,48,4.27
+C0113,T0036,Data Science,Self-Paced,Beginner,48.16,16,4.5
+C0114,T0066,Cybersecurity,Self-Paced,Intermediate,105.1,39,4.35
+C0115,T0031,Business & Finance,Live Bootcamp,Beginner,102.59,38,4.25
+C0116,T0078,Cybersecurity,Self-Paced,Intermediate,97.95,29,4.3
+C0117,T0038,Cybersecurity,Hybrid,Intermediate,135.06,50,3.93
+C0118,T0102,UI/UX Design,Self-Paced,Beginner,42.33,26,3.81
+C0119,T0040,Data Science,Self-Paced,Intermediate,104.78,46,4.09
+C0120,T0026,Business & Finance,Self-Paced,Beginner,49.53,32,4.47
+C0121,T0059,Data Science,Live Bootcamp,Beginner,85.72,23,4.75
+C0122,T0005,Business & Finance,Hybrid,Intermediate,127.94,34,4.45
+C0123,T0099,UI/UX Design,Live Bootcamp,Advanced,287.37,62,5.0
+C0124,T0037,Business & Finance,Self-Paced,Beginner,57.89,23,4.15
+C0125,T0098,Business & Finance,Live Bootcamp,Beginner,98.68,6,4.29
+C0126,T0010,Web Development,Self-Paced,Advanced,159.42,59,4.18
+C0127,T0079,Cloud & DevOps,Self-Paced,Intermediate,78.9,33,4.32
+C0128,T0025,Cloud & DevOps,Self-Paced,Beginner,45.19,15,3.95
+C0129,T0006,Web Development,Live Bootcamp,Intermediate,206.83,38,4.5
+C0130,T0022,Cybersecurity,Live Bootcamp,Advanced,302.87,48,4.66
+C0131,T0089,Data Science,Self-Paced,Intermediate,105.18,34,4.64
+C0132,T0044,Cybersecurity,Live Bootcamp,Beginner,111.39,26,4.71
+C0133,T0086,UI/UX Design,Live Bootcamp,Beginner,88.12,26,4.2
+C0134,T0024,Web Development,Self-Paced,Advanced,152.58,65,4.94
+C0135,T0016,Web Development,Self-Paced,Advanced,135.73,61,3.57
+C0136,T0006,Web Development,Self-Paced,Beginner,55.94,32,3.85
+C0137,T0108,Business & Finance,Self-Paced,Beginner,48.36,23,4.73
+C0138,T0088,Web Development,Hybrid,Intermediate,125.22,29,4.64
+C0139,T0054,Cloud & DevOps,Live Bootcamp,Beginner,115.53,31,4.23
+C0140,T0003,Cloud & DevOps,Self-Paced,Intermediate,106.07,48,4.0
+C0141,T0078,Cybersecurity,Hybrid,Beginner,60.85,37,4.57
+C0142,T0037,Business & Finance,Hybrid,Intermediate,111.96,31,4.51
+C0143,T0054,Cloud & DevOps,Self-Paced,Beginner,47.29,31,4.66
+C0144,T0116,Web Development,Hybrid,Beginner,65.32,19,4.82
+C0145,T0063,Cloud & DevOps,Live Bootcamp,Beginner,94.19,31,5.0
+C0146,T0104,Cloud & DevOps,Hybrid,Intermediate,153.94,53,3.82
+C0147,T0001,Cybersecurity,Hybrid,Intermediate,113.63,27,4.5
+C0148,T0029,UI/UX Design,Hybrid,Intermediate,131.1,57,3.73
+C0149,T0089,Data Science,Hybrid,Beginner,78.58,22,4.4
+C0150,T0105,Web Development,Hybrid,Intermediate,118.0,44,4.08
+C0151,T0115,Web Development,Self-Paced,Intermediate,108.04,46,5.0
+C0152,T0109,Business & Finance,Self-Paced,Intermediate,95.22,49,3.82
+C0153,T0004,Business & Finance,Live Bootcamp,Beginner,104.45,43,4.57
+C0154,T0037,Business & Finance,Self-Paced,Intermediate,90.09,39,4.65
+C0155,T0040,Data Science,Self-Paced,Intermediate,87.83,34,4.44
+C0156,T0110,Cloud & DevOps,Self-Paced,Beginner,55.73,26,3.99
+C0157,T0072,Cloud & DevOps,Live Bootcamp,Advanced,306.82,82,4.2
+C0158,T0047,Web Development,Self-Paced,Advanced,129.22,72,3.87
+C0159,T0058,Data Science,Self-Paced,Beginner,43.44,13,3.66
+C0160,T0091,Cloud & DevOps,Hybrid,Intermediate,127.4,41,3.71
+C0161,T0043,Data Science,Self-Paced,Intermediate,86.48,25,4.25
+C0162,T0053,Cloud & DevOps,Self-Paced,Beginner,54.72,28,4.19
+C0163,T0026,Data Science,Live Bootcamp,Intermediate,211.22,30,4.05
+C0164,T0101,Data Science,Live Bootcamp,Intermediate,183.02,48,4.55
+C0165,T0120,Web Development,Self-Paced,Beginner,47.26,10,4.82
+C0166,T0032,Data Science,Live Bootcamp,Beginner,97.51,7,4.88
+C0167,T0058,Data Science,Hybrid,Beginner,70.72,31,3.66
+C0168,T0070,Data Science,Self-Paced,Beginner,44.86,34,5.0
+C0169,T0042,UI/UX Design,Live Bootcamp,Beginner,88.05,19,4.61
+C0170,T0002,Web Development,Self-Paced,Beginner,61.24,17,4.72
+C0171,T0075,UI/UX Design,Hybrid,Intermediate,137.29,28,4.65
+C0172,T0055,Business & Finance,Self-Paced,Beginner,48.73,17,4.07
+C0173,T0105,Cloud & DevOps,Hybrid,Intermediate,112.15,36,4.11
+C0174,T0090,Web Development,Live Bootcamp,Intermediate,197.88,43,
+C0175,T0041,Data Science,Hybrid,Beginner,79.43,34,4.07
+C0176,T0119,Web Development,Live Bootcamp,Intermediate,175.83,38,4.91
+C0177,T0077,Cloud & DevOps,Live Bootcamp,Beginner,108.99,6,4.5
+C0178,T0017,Business & Finance,Live Bootcamp,Beginner,81.48,21,4.31
+C0179,T0108,Business & Finance,Self-Paced,Beginner,42.69,28,5.0
+C0180,T0003,Cloud & DevOps,Self-Paced,Beginner,46.42,37,3.9
+C0181,T0081,UI/UX Design,Live Bootcamp,Beginner,84.45,40,4.33
+C0182,T0028,Business & Finance,Hybrid,Beginner,70.47,27,4.12
+C0183,T0022,Business & Finance,Self-Paced,Intermediate,88.47,17,4.05
+C0184,T0019,Cybersecurity,Self-Paced,Intermediate,102.77,19,4.56
+C0185,T0111,Data Science,Self-Paced,Beginner,55.64,26,4.36
+C0186,T0084,Data Science,Hybrid,Intermediate,140.35,45,4.23
+C0187,T0036,Cybersecurity,Hybrid,Beginner,75.39,30,
+C0188,T0023,Data Science,Self-Paced,Advanced,151.94,60,4.53
+C0189,T0064,Cloud & DevOps,Self-Paced,Beginner,49.69,17,4.02
+C0190,T0017,Business & Finance,Self-Paced,Beginner,51.91,31,4.5
+C0191,T0035,Business & Finance,Live Bootcamp,Beginner,83.35,19,4.33
+C0192,T0037,Business & Finance,Self-Paced,Advanced,153.7,66,4.29
+C0193,T0111,Data Science,Self-Paced,Intermediate,90.92,46,5.0
+C0194,T0089,Data Science,Live Bootcamp,Intermediate,146.67,45,4.47
+C0195,T0045,Data Science,Self-Paced,Intermediate,76.53,50,4.32
+C0196,T0088,Web Development,Self-Paced,Beginner,43.41,17,3.97
+C0197,T0074,Business & Finance,Self-Paced,Beginner,42.72,34,4.59
+C0198,T0045,Data Science,Self-Paced,Advanced,138.35,51,4.33
+C0199,T0090,Web Development,Live Bootcamp,Intermediate,205.26,33,5.0
+C0200,T0074,UI/UX Design,Self-Paced,Intermediate,100.72,40,4.25
+C0201,T0023,Data Science,Hybrid,Beginner,68.71,15,4.51
+C0202,T0064,Cloud & DevOps,Live Bootcamp,Beginner,80.58,28,3.93
+C0203,T0033,Web Development,Self-Paced,Intermediate,101.99,48,3.79
+C0204,T0027,Web Development,Self-Paced,Intermediate,108.86,42,4.78
+C0205,T0088,Business & Finance,Self-Paced,Beginner,60.94,32,4.23
+C0206,T0051,Cloud & DevOps,Live Bootcamp,Beginner,95.47,39,4.7
+C0207,T0118,Cybersecurity,Self-Paced,Advanced,153.09,45,4.87
+C0208,T0029,UI/UX Design,Hybrid,Intermediate,127.42,35,4.08
+C0209,T0034,Business & Finance,Self-Paced,Advanced,122.53,35,4.93
+C0210,T0056,Data Science,Self-Paced,Beginner,59.32,34,4.2
+C0211,T0035,Business & Finance,Live Bootcamp,Beginner,84.28,22,4.25
+C0212,T0009,Cybersecurity,Self-Paced,Advanced,141.22,69,4.04
+C0213,T0028,Business & Finance,Hybrid,Beginner,76.36,30,4.23
+C0214,T0108,Business & Finance,Self-Paced,Beginner,58.8,19,4.96
+C0215,T0067,UI/UX Design,Self-Paced,Beginner,52.96,24,4.46
+C0216,T0022,Business & Finance,Hybrid,Advanced,215.24,59,4.19
+C0217,T0095,Cybersecurity,Self-Paced,Advanced,164.62,74,4.93
+C0218,T0115,Web Development,Hybrid,Advanced,230.63,65,4.67
+C0219,T0046,Cybersecurity,Self-Paced,Intermediate,84.09,32,4.37
+C0220,T0079,Data Science,Hybrid,Beginner,70.76,11,4.69
+C0221,T0055,UI/UX Design,Self-Paced,Intermediate,95.99,34,4.22
+C0222,T0037,Cybersecurity,Self-Paced,Advanced,134.7,51,4.46
+C0223,T0059,UI/UX Design,Live Bootcamp,Intermediate,168.18,47,4.89
+C0224,T0031,Web Development,Self-Paced,Beginner,44.28,17,4.1
+C0225,T0054,Cloud & DevOps,Self-Paced,Beginner,46.65,15,4.41
+C0226,T0093,Cybersecurity,Self-Paced,Intermediate,96.67,41,4.5
+C0227,T0055,Business & Finance,Live Bootcamp,Beginner,101.14,34,3.96
+C0228,T0097,UI/UX Design,Live Bootcamp,Intermediate,187.65,43,3.99
+C0229,T0032,Data Science,Self-Paced,Intermediate,92.34,29,4.71
+C0230,T0073,Data Science,Self-Paced,Beginner,50.47,31,5.0
+C0231,T0025,Cloud & DevOps,Self-Paced,Beginner,46.62,20,3.92
+C0232,T0086,UI/UX Design,Self-Paced,Beginner,52.73,30,4.8
+C0233,T0046,Cybersecurity,Self-Paced,Advanced,166.7,55,4.45
+C0234,T0098,Cybersecurity,Hybrid,Beginner,70.01,25,4.7
+C0235,T0080,UI/UX Design,Live Bootcamp,Intermediate,154.34,52,
+C0236,T0120,Web Development,Live Bootcamp,Intermediate,188.32,16,4.91
+C0237,T0062,Web Development,Self-Paced,Beginner,49.07,24,4.86
+C0238,T0117,Cloud & DevOps,Self-Paced,Advanced,169.92,78,4.64
+C0239,T0021,Data Science,Self-Paced,Intermediate,87.64,40,3.86
+C0240,T0068,Data Science,Self-Paced,Beginner,51.54,21,4.15
+C0241,T0034,Cybersecurity,Hybrid,Beginner,76.58,24,4.54
+C0242,T0087,Data Science,Hybrid,Intermediate,110.09,58,4.01
+C0243,T0009,Cybersecurity,Self-Paced,Beginner,59.94,31,4.3
+C0244,T0075,UI/UX Design,Self-Paced,Beginner,45.59,23,4.97
+C0245,T0070,Cybersecurity,Self-Paced,Beginner,45.85,38,4.71
+C0246,T0004,Cloud & DevOps,Live Bootcamp,Advanced,293.01,65,4.2
+C0247,T0046,Cybersecurity,Self-Paced,Advanced,119.85,60,4.47
+C0248,T0088,Web Development,Self-Paced,Beginner,49.08,28,
+C0249,T0111,Data Science,Live Bootcamp,Advanced,300.27,60,4.81
+C0250,T0008,Cloud & DevOps,Self-Paced,Intermediate,94.19,48,4.14
