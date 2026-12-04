@@ -4,7 +4,7 @@
 **Domain:** Workforce Upskilling & EdTech Predictive Analytics  
 ## 🚀 Live Dashboard
 
-🔗 **[Open EduPro Live Dashboard](https://YOUR-ACTUAL-STREAMLIT-LINK.streamlit.app)**
+🔗 **[Open EduPro Live Dashboard](https://eduappemandrevenueforecastingcomplete-g3bqw2xgtmf54ufhjyo2es.streamlit.app/))**
 
 The dashboard provides:
 
