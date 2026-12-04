@@ -1,52 +1,24 @@
-Here is a ready-to-use `README.md` tailored for uploading the **EduPro Predictive Intelligence** project to GitHub.
+# Executive Summary: Predictive Course Demand & Revenue Intelligence 
+**System:** EduPro Predictive Analytics & Decision-Support Platform  
 
-```markdown
-# EduPro Predictive Intelligence: Course Demand & Revenue Forecasting
+---
 
-**Prepared for:** Unified Mentor & Toronto Government Parks, Forestry & Recreation  
-**Domain:** EdTech Predictive Analytics & Workforce Upskilling Decision Support  
+## 1. Strategic Context
+Public-sector workforce development and digital upskilling initiatives require transparent, evidence-based resource allocation. Previously, curriculum expansion and program budgeting on **EduPro** relied on historical averages, making it difficult to anticipate enrollment surges, optimize tuition subsidies, or align instructor staffing with community demand.
 
-## Overview
+## 2. Solution Overview
+We engineered an integrated predictive analytics pipeline and live **Streamlit** web application covering **250 courses**, **120 instructors**, **3,000 learners**, and **29,597 enrollment transactions**. The system forecasts:
+- **Course-Level Enrollment Demand** (`Ridge Regression`, **$R^2 = 0.9777$**)
+- **Course-Level Gross Revenue** (`Gradient Boosting`, **$R^2 = 0.8538$**)
+- **Category-Level Portfolio Revenue** (**$R^2 = 0.9974$**)
 
-This repository provides an end-to-end machine learning pipeline and interactive **Streamlit** web application for forecasting **Course Enrollment Demand (`EnrollmentCount`)**, **Course-Level Revenue (`CourseRevenue`)**, and **Aggregated Category Revenue (`CategoryRevenue`)** on the **EduPro** online learning platform.
+## 3. Key Findings for Policy & Program Planning
+- **High-Precision Budget Forecasting:** Category-level revenue forecasts explain **99.74% of variance**, equipping municipal program managers with reliable quarterly revenue and seat-capacity projections.
+- **Faculty Quality & Alignment Multiplier:** Instructor domain alignment (`ExpertiseCategoryMatch`) and instructor ratings (`TeacherRating`) are decisive drivers of learner uptake, validating targeted faculty recruitment standards.
+- **Accessible Pricing Sweet Spot:** Entry-level (`Beginner`) programs in *Data Science*, *Web Development*, and *Cloud & DevOps* maximize public participation while maintaining sustainable program unit economics in the `$75–$145` mid-tier range.
 
-Instead of relying solely on reactive reporting, the system combines relational course metadata, instructor credentials, learner records, and transaction logs to support proactive course launches, tuition pricing adjustments, instructor onboarding, and category budget planning.
-
-## Repository Structure
-
-```text
-edupro_demand_revenue_forecasting/
-├── app.py                                      # Streamlit multi-module web application
-├── requirements.txt                            # Python package dependencies
-├── README.md                                   # Project documentation and setup guide
-├── data/
-│   ├── raw/
-│   │   ├── Users.csv                           # 3,000-learner profile dataset
-│   │   ├── Courses.csv                         # 250-course relational catalog
-│   │   ├── Teachers.csv                        # 120-instructor profile table
-│   │   ├── Transactions.csv                    # 29,597 historical enrollment transactions
-│   │   └── EduPro_Online_Platform.xlsx         # Combined multi-sheet Excel workbook
-│   └── processed/
-│       ├── course_features.csv                 # Merged and engineered feature matrix
-│       ├── course_predictions.csv              # Course-level demand and revenue forecasts
-│       ├── category_summary.csv                # Historical category summary metrics
-│       └── category_revenue_forecast.csv       # Aggregated category revenue forecasts
-├── models/
-│   ├── best_enrollmentcount_model.joblib       # Trained Ridge Regression pipeline
-│   ├── best_courserevenue_model.joblib         # Trained Gradient Boosting pipeline
-│   ├── model_comparison_metrics.csv            # MAE, RMSE, and R² evaluation metrics
-│   ├── model_metadata.json                     # Selected features and model registry
-│   ├── feature_importance_enrollmentcount.csv  # Enrollment demand feature importances
-│   ├── feature_importance_courserevenue.csv    # Course revenue feature importances
-│   ├── test_predictions_enrollmentcount.csv    # Holdout predictions for enrollment count
-│   └── test_predictions_courserevenue.csv      # Holdout predictions for course revenue
-├── src/
-│   ├── data_preprocessing.py                   # Data merging, imputation, and feature engineering
-│   ├── train_models.py                         # Baseline and ensemble training and evaluation
-│   └── predict.py                              # Single-course inference helper for the dashboard
-└── reports/
-    ├── Research_Paper_EDA_Insights.md          # EDA, methodology, results, and recommendations
-    └── Executive_Summary_Stakeholders.md       # Stakeholder summary for policy and planning
+## 4. Operational Readiness
+All data pipelines (`src/`), serialized production models (`models/`), technical reports (`reports/`), and the interactive scenario simulator (`app.py`) are packaged and ready for immediate deployment by stakeholders.
 
 ```
 
