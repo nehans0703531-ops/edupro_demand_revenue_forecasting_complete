@@ -2,7 +2,18 @@
 
 **Prepared for:** Unified Mentor & Toronto Government Parks, Forestry & Recreation  
 **Domain:** Workforce Upskilling & EdTech Predictive Analytics  
+## 🚀 Live Dashboard
 
+🔗 **[Open EduPro Live Dashboard](https://YOUR-ACTUAL-STREAMLIT-LINK.streamlit.app)**
+
+The dashboard provides:
+
+- Course demand prediction
+- Enrollment forecasting
+- Revenue forecasting
+- Category-level revenue analysis
+- Interactive visualizations
+- Business insights
 ## Project Overview
 This repository provides an end-to-end machine learning pipeline and interactive **Streamlit** decision-support dashboard for forecasting **Course Enrollment Demand**, **Course Revenue**, and **Category-Level Revenue** on the EduPro online learning platform.
 
