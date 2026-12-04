@@ -1,68 +1,28 @@
-"""
-EduPro demand and revenue prediction helper.
+import joblib
+import os
+import pandas as pd
 
-This file expects model.pkl in the same directory.
-The included model.pkl is a DEMONSTRATION model trained on synthetic sample data.
-Retrain it with your real dataset before using predictions for business decisions.
-"""
-from pathlib import Path
-import pickle
 
-MODEL_PATH = Path(__file__).resolve().parent / "model.pkl"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-def _load_model():
-    if not MODEL_PATH.exists():
+
+def load_model(model_name):
+    model_path = os.path.join(BASE_DIR, "models", model_name)
+
+    if not os.path.exists(model_path):
         raise FileNotFoundError(
-            f"model.pkl was not found at {MODEL_PATH}. "
-            "Place model.pkl in the same folder as predict.py."
+            f"Model file not found: {model_path}"
         )
-    with MODEL_PATH.open("rb") as file:
-        return pickle.load(file)
 
-_model = None
+    return joblib.load(model_path)
 
-def predict_single_course(course_name, month=1, course_price=4999, marketing_spend=10000):
-    """
-    Predict course demand (expected enrollments) and revenue.
 
-    Parameters:
-        course_name: Course name, e.g. "Python" or "Data Science"
-        month: Month number from 1 to 12
-        course_price: Course fee in your currency
-        marketing_spend: Marketing budget in your currency
+def predict_single_course(course_data):
+    model = load_model("enrollment_model.pkl")
 
-    Returns:
-        dict with predicted_demand and predicted_revenue.
-    """
-    global _model
-    if not isinstance(course_name, str) or not course_name.strip():
-        raise ValueError("course_name must be a non-empty string.")
-    month = int(month)
-    if not 1 <= month <= 12:
-        raise ValueError("month must be between 1 and 12.")
-    course_price = float(course_price)
-    marketing_spend = float(marketing_spend)
-    if course_price < 0 or marketing_spend < 0:
-        raise ValueError("course_price and marketing_spend cannot be negative.")
+    if isinstance(course_data, dict):
+        course_data = pd.DataFrame([course_data])
 
-    if _model is None:
-        _model = _load_model()
+    prediction = model.predict(course_data)
 
-    features = [{
-        "course_name": course_name.strip(),
-        "month": str(month),
-        "course_price": course_price,
-        "marketing_spend": marketing_spend,
-    }]
-    predicted = _model.predict(features)[0]
-    demand = max(0.0, float(predicted[0]))
-    revenue = max(0.0, float(predicted[1]))
-    return {
-        "course_name": course_name.strip(),
-        "predicted_demand": round(demand, 2),
-        "predicted_revenue": round(revenue, 2),
-    }
-
-if __name__ == "__main__":
-    result = predict_single_course("Python", month=9, course_price=4999, marketing_spend=10000)
-    print(result)
+    return prediction[0]

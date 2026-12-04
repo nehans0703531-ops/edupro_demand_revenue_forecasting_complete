@@ -7,7 +7,7 @@ import plotly.graph_objects as go
 import streamlit as st
 
 sys.path.append(os.path.join(os.path.dirname(__file__), "src"))
-from predict import predict_single_course
+from src.predict import predict_single_course
 
 st.set_page_config(
     page_title="EduPro Demand & Revenue Forecasting",
